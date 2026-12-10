@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StickS3</string>
+    <string name="widget_desc">Быстрая заметка на StickS3: текст или голос</string>
+</resources>
